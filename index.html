@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISA 10년 투자 플래너</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- 스티키 네비게이션 (스크롤 후 표시) -->
+  <nav class="sticky-nav" id="sticky-nav">
+    <div class="sticky-nav-inner">
+      <span class="sticky-logo">ISA 플래너</span>
+      <div class="sticky-links">
+        <a href="#timeline">순환 전략</a>
+        <a href="#simulator">시뮬레이터</a>
+        <a href="#tax">세액공제</a>
+        <a href="#phases">단계별 전략</a>
+        <a href="#checklist">체크리스트</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">2026 ~ 2035 · 10년 절세 투자 플래너</div>
+      <h1 class="hero-title">ISA 3년 순환으로<br>10년 후 <em>2억</em>을 만드세요</h1>
+      <p class="hero-sub">세금은 최대 798만 원 아끼고, 연금저축 복리로 노후를 준비하는<br>스마트한 ISA 순환 전략</p>
+      <div class="hero-metrics">
+        <div class="hero-metric">
+          <span class="hero-metric-val">1.5억 ~ 2억</span>
+          <span class="hero-metric-key">10년 목표 자산</span>
+        </div>
+        <div class="hero-metric-divider"></div>
+        <div class="hero-metric">
+          <span class="hero-metric-val">798만 원</span>
+          <span class="hero-metric-key">세액공제 누적</span>
+        </div>
+        <div class="hero-metric-divider"></div>
+        <div class="hero-metric">
+          <span class="hero-metric-val">3회 순환</span>
+          <span class="hero-metric-key">납입 한도 초기화</span>
+        </div>
+      </div>
+      <a href="#features" class="hero-cta">전략 살펴보기 →</a>
+    </div>
+    <a href="#features" class="hero-scroll-hint">
+      <span>스크롤</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- 핵심 특징 3가지 -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h3>3년 순환 전략</h3>
+          <p>ISA 의무기간(3년) 만료마다 연금저축으로 이전하고 ISA 재가입. 계좌당 1억 한도를 3회 활용합니다.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💸</div>
+          <h3>세액공제 3회 반복</h3>
+          <p>매 전환 시 이전 금액의 10%, 최대 300만 원 세액공제. 기존 연금저축 한도와 별도로 추가 적용됩니다.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3>복리 10년 극대화</h3>
+          <p>연금저축으로 이전된 자산이 계속 운용되어 10년 복리로 성장. 55세 이후 낮은 세율로 연금 수령합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- 1. ISA 순환 전략 타임라인 -->
+    <section id="timeline" class="section">
+      <h2 class="section-title">ISA 순환 → 연금저축 이전 전략</h2>
+      <p class="section-desc">3년 의무기간 만료마다 전액 해지 → 연금저축펀드 이전 → ISA 재가입을 반복합니다.</p>
+
+      <div class="timeline">
+        <div class="timeline-item cycle" data-cycle="1">
+          <div class="timeline-badge">1차</div>
+          <div class="timeline-card">
+            <div class="cycle-header">
+              <span class="cycle-label">1차 ISA</span>
+              <span class="cycle-period">2026 ~ 2028</span>
+            </div>
+            <ul class="cycle-info">
+              <li>연 납입 <strong>600만 원</strong></li>
+              <li>예상 자산 <strong>약 1,980만 원</strong></li>
+              <li>전환 세액공제 <strong>약 198만 원</strong></li>
+            </ul>
+          </div>
+          <div class="timeline-arrow">→ 연금저축 이전</div>
+        </div>
+
+        <div class="timeline-item cycle" data-cycle="2">
+          <div class="timeline-badge">2차</div>
+          <div class="timeline-card">
+            <div class="cycle-header">
+              <span class="cycle-label">2차 ISA</span>
+              <span class="cycle-period">2029 ~ 2031</span>
+            </div>
+            <ul class="cycle-info">
+              <li>연 납입 <strong>1,200만 원</strong></li>
+              <li>예상 자산 <strong>약 4,020만 원</strong></li>
+              <li>전환 세액공제 <strong>최대 300만 원</strong></li>
+            </ul>
+          </div>
+          <div class="timeline-arrow">→ 연금저축 이전</div>
+        </div>
+
+        <div class="timeline-item cycle" data-cycle="3">
+          <div class="timeline-badge">3차</div>
+          <div class="timeline-card">
+            <div class="cycle-header">
+              <span class="cycle-label">3차 ISA</span>
+              <span class="cycle-period">2032 ~ 2035</span>
+            </div>
+            <ul class="cycle-info">
+              <li>연 납입 <strong>1,800만 원</strong></li>
+              <li>예상 자산 <strong>약 8,200만 원</strong></li>
+              <li>전환 세액공제 <strong>최대 300만 원</strong></li>
+            </ul>
+          </div>
+          <div class="timeline-arrow">→ 연금 수령 준비</div>
+        </div>
+
+        <div class="timeline-item final">
+          <div class="timeline-badge final-badge">🎯</div>
+          <div class="timeline-card highlight-card">
+            <div class="cycle-header">
+              <span class="cycle-label">연금저축 누적</span>
+              <span class="cycle-period">2035년 말</span>
+            </div>
+            <ul class="cycle-info">
+              <li>목표 <strong>1억 5,000만 ~ 2억 원</strong></li>
+              <li>세액공제 합계 <strong>약 798만 원</strong></li>
+              <li>55세 이후 <strong>연금 수령</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 전환 절차 -->
+      <div class="transfer-steps">
+        <h3>만기 시 연금저축 이전 절차 (공통)</h3>
+        <div class="steps">
+          <div class="step"><span class="step-num">①</span><span class="step-text">ISA 만기 확인<br><small>만기 1~2개월 전</small></span></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><span class="step-num">②</span><span class="step-text">연금저축펀드<br>계좌 준비</span></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><span class="step-num">③</span><span class="step-text">이전 신청<br><small class="urgent">만기 후 60일 이내</small></span></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><span class="step-num">④</span><span class="step-text">세액공제<br>연말정산 신청</span></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><span class="step-num">⑤</span><span class="step-text">ISA 재가입<br><small>즉시 가능</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 투자 시뮬레이터 -->
+    <section id="simulator" class="section">
+      <h2 class="section-title">투자 시뮬레이터</h2>
+      <p class="section-desc">월 납입액과 목표 수익률을 조정해 10년 후 예상 자산을 확인하세요.</p>
+
+      <div class="simulator-layout">
+        <div class="simulator-controls">
+          <div class="control-group">
+            <label>1차 ISA 월 납입액</label>
+            <div class="slider-row">
+              <input type="range" id="pmt1" min="20" max="100" value="50" step="5">
+              <span class="slider-val" id="pmt1-val">50만 원</span>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>2차 ISA 월 납입액</label>
+            <div class="slider-row">
+              <input type="range" id="pmt2" min="50" max="167" value="100" step="5">
+              <span class="slider-val" id="pmt2-val">100만 원</span>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>3차 ISA 월 납입액</label>
+            <div class="slider-row">
+              <input type="range" id="pmt3" min="50" max="167" value="150" step="5">
+              <span class="slider-val" id="pmt3-val">150만 원</span>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>연평균 수익률</label>
+            <div class="rate-buttons">
+              <button class="rate-btn" data-rate="0.05">5%</button>
+              <button class="rate-btn active" data-rate="0.07">7%</button>
+              <button class="rate-btn" data-rate="0.10">10%</button>
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="sim-result-item">
+              <span class="sim-label">1차 ISA 만기 자산</span>
+              <span class="sim-value" id="res1">-</span>
+            </div>
+            <div class="sim-result-item">
+              <span class="sim-label">2차 ISA 만기 자산</span>
+              <span class="sim-value" id="res2">-</span>
+            </div>
+            <div class="sim-result-item">
+              <span class="sim-label">3차 ISA 만기 자산</span>
+              <span class="sim-value" id="res3">-</span>
+            </div>
+            <div class="sim-result-item highlight">
+              <span class="sim-label">연금저축 누적 목표</span>
+              <span class="sim-value" id="res-total">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="simulator-chart">
+          <canvas id="growthChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 세액공제 계산기 -->
+    <section id="tax" class="section">
+      <h2 class="section-title">전환 세액공제 계산기</h2>
+      <p class="section-desc">ISA 만기 후 연금저축 이전 금액에 따른 세액공제 혜택을 계산합니다.</p>
+
+      <div class="tax-layout">
+        <div class="tax-table-wrap">
+          <table class="tax-table">
+            <thead>
+              <tr>
+                <th>전환 시기</th>
+                <th>이전 금액</th>
+                <th>세액공제 (10%)</th>
+                <th>절세액 (16.5%)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2028년 말 (1차)</td>
+                <td><input type="number" class="tax-input" id="tax1" value="1980" min="0" max="10000">만 원</td>
+                <td class="tax-deduction" id="td1">-</td>
+                <td class="tax-saving" id="ts1">-</td>
+              </tr>
+              <tr>
+                <td>2031년 말 (2차)</td>
+                <td><input type="number" class="tax-input" id="tax2" value="4020" min="0" max="10000">만 원</td>
+                <td class="tax-deduction" id="td2">-</td>
+                <td class="tax-saving" id="ts2">-</td>
+              </tr>
+              <tr>
+                <td>2035년 말 (3차)</td>
+                <td><input type="number" class="tax-input" id="tax3" value="8200" min="0" max="10000">만 원</td>
+                <td class="tax-deduction" id="td3">-</td>
+                <td class="tax-saving" id="ts4">-</td>
+              </tr>
+              <tr class="tax-total-row">
+                <td colspan="2"><strong>합계</strong></td>
+                <td class="tax-deduction" id="td-total">-</td>
+                <td class="tax-saving" id="ts-total">-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tax-note">
+          <p>📌 세액공제 한도: 1회 최대 <strong>300만 원</strong></p>
+          <p>📌 기존 연금저축 납입 공제 한도와 <strong>별도 추가 적용</strong></p>
+          <p>📌 이전 금액이 3,000만 원 이상이면 한도(300만 원) 자동 적용</p>
+          <p>📌 만기일로부터 <strong>60일 이내</strong> 이전 완료 필수</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Phase별 전략 -->
+    <section id="phases" class="section">
+      <h2 class="section-title">단계별 투자 전략</h2>
+
+      <div class="phase-tabs">
+        <button class="phase-tab active" data-phase="1">Phase 1<br><small>2026~2028</small></button>
+        <button class="phase-tab" data-phase="2">Phase 2<br><small>2029~2031</small></button>
+        <button class="phase-tab" data-phase="3">Phase 3<br><small>2032~2035</small></button>
+      </div>
+
+      <div class="phase-content" id="phase-content">
+        <!-- JS로 렌더링 -->
+      </div>
+    </section>
+
+    <!-- 5. 연도별 체크리스트 -->
+    <section id="checklist" class="section">
+      <h2 class="section-title">연도별 실행 체크리스트</h2>
+
+      <div class="progress-bar-wrap">
+        <div class="progress-label">전체 진행률 <span id="progress-pct">0%</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+
+      <div id="checklist-container">
+        <!-- JS로 렌더링 -->
+      </div>
+    </section>
+
+    <!-- 6. 기대 효과 요약 -->
+    <section id="summary" class="section">
+      <h2 class="section-title">기대 효과 요약</h2>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="summary-icon">💰</div>
+          <div class="summary-value">1.5억 ~ 2억 원</div>
+          <div class="summary-label">10년 말 연금저축 누적 목표</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">🎁</div>
+          <div class="summary-value">약 798만 원</div>
+          <div class="summary-label">3회 전환 세액공제 누적</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📉</div>
+          <div class="summary-value">약 130만 원</div>
+          <div class="summary-label">직접 절세액 (세율 16.5%)</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📊</div>
+          <div class="summary-value">3.3 ~ 5.5%</div>
+          <div class="summary-label">연금 수령 시 세율 (일반 15.4%)</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">🔄</div>
+          <div class="summary-value">3회 순환</div>
+          <div class="summary-label">ISA 재가입으로 납입 한도 초기화</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">🏛️</div>
+          <div class="summary-value">3층 구조</div>
+          <div class="summary-label">연금저축 + 국민연금 + ISA</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>본 페이지는 일반적인 참고 자료이며, 실제 투자 전 증권사 및 세무사 상담을 권장합니다.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
